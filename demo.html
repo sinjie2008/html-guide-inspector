@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML Guide Inspector CDN Demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6fa; color: #1f2937; font-family: Arial, sans-serif; }
+    header { padding: 20px 28px; background: #fff; border-bottom: 1px solid #d9dee8; }
+    header h1 { margin: 0 0 6px; font-size: 22px; }
+    header p { margin: 0; color: #667085; }
+    main { max-width: 1080px; margin: 0 auto; padding: 42px 24px 80px; }
+    .hero { margin-bottom: 28px; padding: 34px 38px; background: #eef4ff; border: 1px solid #b9c9f5; border-radius: 16px; }
+    .hero h2 { margin: 0 0 12px; font-size: 32px; }
+    .hero p { margin: 0 0 20px; color: #667085; line-height: 1.7; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .card { margin: 8px 0 16px; padding: 24px; background: #fff; border: 1px solid #d9dee8; border-radius: 15px; }
+    .card h3 { margin: 0 0 10px; }
+    .card p { margin: 0 0 18px; color: #667085; line-height: 1.6; }
+    .button { display: inline-block; padding: 10px 14px; color: #fff; background: #3563e9; border: 0; border-radius: 9px; font-weight: 700; }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML Guide Inspector</h1>
+    <p>Hover any element. Click to lock the selected element.</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>CDN-ready inspector</h2>
+      <p>
+        The inspector is loaded by one JavaScript file. It injects its own styles,
+        box-model arrows, labels, controls, and grid/flex gap measurements.
+      </p>
+      <button class="button">Example button</button>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Card one</h3>
+        <p>This card has padding, margin, width, height, and a grid gap.</p>
+        <button class="button">Action</button>
+      </article>
+
+      <article class="card">
+        <h3>Card two</h3>
+        <p>Hover the card to see the purple gap arrow between both cards.</p>
+        <button class="button">Action</button>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    window.HTML_GUIDE_INSPECTOR_CONFIG = {
+      autoStart: true,
+      enabled: true,
+      showControl: true,
+      rootSelector: 'body',
+      lockOnClick: true
+    };
+  </script>
+  <script src="./html-guide-inspector.js"></script>
+</body>
+</html>
